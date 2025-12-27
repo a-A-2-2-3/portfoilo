@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Female Programmer |My projects </title>
+    <style>/* --- 1. إعدادات عامة --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Tajawal', sans-serif; /* استخدام خط تجوال */
+    background-color: #f0f2f5;
+    direction: rtl;
+}
+
+/* --- 2. تنسيق العنوان الرئيسي --- */
+.main-title {
+    text-align: center;
+    margin: 50px 0 30px;
+    color: #333;
+}
+
+.main-title h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    color: #2c3e50;
+}
+
+.main-title p {
+    color: #777;
+    font-size: 1.1rem;
+}
+
+/* --- 3. تنسيق الحاوية (Container) --- */
+.container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; /* يسمح بنزول العناصر للأسفل */
+    gap: 30px; /* المسافة بين البلوكات */
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto; /* توسيط الحاوية في الصفحة */
+}
+
+/* --- 4. تنسيق البلوك (Card) --- */
+.card {
+    background-color: #fff;
+    width: 320px; /* عرض البلوك */
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1); /* ظل ناعم */
+    transition: 0.3s ease; /* نعومة الحركة عند التحويم */
+    position: relative;
+    overflow: hidden;
+}
+
+/* تأثير عند مرور الماوس على البلوك */
+.card:hover {
+    transform: translateY(-10px); /* يرتفع لأعلى */
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* شريط ملون علوي للجمالية */
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 5px;
+    background: linear-gradient(to left, #00c6ff, #0072ff);
+    transform: scaleX(0);
+    transition: 0.4s;
+}
+
+.card:hover::before {
+    transform: scaleX(1);
+}
+
+/* --- 5. تنسيق المحتوى الداخلي للبلوك --- */
+.icon {
+    font-size: 50px;
+    color: #0072ff;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.card p {
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    font-size: 0.95rem;
+}
+
+/* --- 6. تنسيق الزر --- */
+.btn {
+    display: inline-block;
+    text-decoration: none;
+    padding: 10px 25px;
+    background-color: #0072ff;
+    color: white;
+    border-radius: 25px;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: #005bb5;
+}
+
+/* --- 7. التجاوب مع الموبايل --- */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .card {
+        width: 100%;
+        max-width: 400px;
+    }
+}</style>
+    <!--<link rel="stylesheet" href="SEVICES.CSS">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">-->
+
+</head>
+<body>
+    <div class="main-title">
+        <h1>My projects </h1>
+        <p>اكتشف الحلول التقنية التي أقدمها لتطوير الانظمة </p>
+    </div>
+
+    <div class="container">
+        
+        <div class="card">
+            <div class="icon">
+                <i class="fas fa-code"></i>
+            </div>
+            <h3>إدارة الطلاب باستخدام CRUD </strong> نظام لادارة بيانات الطلاب  </h3>
+            <a href="index.html" class="btn">Home </a>
+        </div>
+        <div class="card">
+            <div class="icon">
+                <i class="fas fa-code"></i>
+            </div>
+            <h3>موقع تعليمي بسيط لتعرف علي اصدارات HTML </strong> تعلم اصدارات HTML</h3>
+            
+            <a href="index.html" class="btn">Home </a>
+        </div>
+        <div class="card">
+            <div class="icon">
+                <i class="fas fa-code"></i>
+            </div>
+            <h3>نظام تطوبر ادارة الدورات التدريبية </strong> موقع لتنظيم الدورات</h3>
+ 
+            <a href="index.html" class="btn">Home </a>
+        </div>
+
+        <div class="card">
+            <div class="icon">
+                <i class="fas fa-rocket"></i>
+            </div>
+            <h3
+            >نظام السجل الطبي الالكتروني </strong>لادارة بيانات المرضي</h3>
+            
+            <a href="index.html" class="btn">Home </a>
+        </div>
+        <div class="card">
+            <div class="icon">
+                <i class="fas fa-rocket"></i>
+            </div>
+            <h3>نظام تطوير مكتبة هوتء قراء </strong>لإدارة مكتبة إلكترونية</h3>
+          
+            <a href="index.html" class="btn">Home </a>
+        </div>
+
+        <div class="card">
+            <div class="icon">
+                <i class="fas fa-shield-alt"></i>
+            </div>
+            <h3>موقع تسهيل حفظ السبع الطوال </strong>لتسهيل حفظ القران الكريم </h3>
+        
+           <a href="index.html" class="btn">Home </a>
+        </div>
+        
+
+    </div>
+
+</body>
+</html>
